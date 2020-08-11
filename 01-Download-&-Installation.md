@@ -1,1 +1,0 @@
-instructions on installing GoB and get it set up
