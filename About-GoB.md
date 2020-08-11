@@ -1,4 +1,3 @@
-# About GoB
 GoB for Blender is a dynamic bridge between ZBrush and Blender, built around a specific file format, the GoZ file. 
 In a single click, send your 3D mesh from ZBrush to Blender, but also your maps to do a render or edit geometry or add an element to your model and if needed, send everything back to ZBrush, still in one click!
 
