@@ -1,4 +1,4 @@
-### Info
+### Info (NOTE: this only applies from version v3_4_7 forward.)
 Instructions on installing and updating GoB and get it set up for the first time.
 
 ***
