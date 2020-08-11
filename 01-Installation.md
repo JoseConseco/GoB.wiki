@@ -17,8 +17,7 @@ https://github.com/JoseConseco/GoB/tree/GoZ-Blender_28
 6. Restart Zbrush and that is it.
 
 ### Update
-1. 
+1. Remove your old GoB addon from your Blender Addons Folder
+2. Copy the extracted GoB addon into your Blender Addon Folder
 
-
-### Setup
 
