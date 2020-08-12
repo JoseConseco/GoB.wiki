@@ -2,8 +2,7 @@
 * [Home][home]
 * [Setup][setup]
 * [Features]
-> * [test]
-> * [test2]
+> * [Project Path]
 * [Workflow][workflow]
 * [FAQ][faq]
 
@@ -11,7 +10,7 @@
 [setup]: https://github.com/JoseConseco/GoB/wiki/01-Installation
 
 [Features]: https://github.com/JoseConseco/GoB/wiki/02-Features
-[test]: https://github.com/JoseConseco/GoB/wiki/02-Features
+[Project Path]: https://github.com/JoseConseco/GoB/wiki/Project-Path
 
 [workflow]: https://github.com/JoseConseco/GoB/wiki/03-Workflow
 [faq]: https://github.com/JoseConseco/GoB/wiki/04-FAQ
