@@ -18,5 +18,5 @@
 [Project Path]: https://github.com/JoseConseco/GoB/wiki/Feature:-Project-Path
 [Object Scale]: https://github.com/JoseConseco/GoB/wiki/Feature:-Object-Scale
 
-[Workflow]: https://github.com/JoseConseco/GoB/wiki/03-Workflow
-[FAQ]: https://github.com/JoseConseco/GoB/wiki/04-FAQ
+[Workflow]: https://github.com/JoseConseco/GoB/wiki/Workflow
+[FAQ]: https://github.com/JoseConseco/GoB/wiki/FAQ
