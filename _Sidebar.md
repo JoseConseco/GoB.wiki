@@ -1,10 +1,14 @@
 # GoB Index
 * [Home]
+***
 * [Installation]
+***
 * [Features]
   * [Project Path]
   * [Object Scale]
+***
 * [Workflow]
+***
 * [FAQ]
 
 [Home]: https://github.com/JoseConseco/GoB/wiki/Home
