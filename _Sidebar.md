@@ -11,7 +11,7 @@
 [Setup]: https://github.com/JoseConseco/GoB/wiki/01-Installation
 
 [Features]: https://github.com/JoseConseco/GoB/wiki/Features
-[Project Path]: https://github.com/JoseConseco/GoB/wiki/Project-Path
+[Project Path]: https://github.com/JoseConseco/GoB/wiki/Feature:-Project-Path
 [Object Scale]: https://github.com/JoseConseco/GoB/wiki/Feature:-Object-Scale
 
 [Workflow]: https://github.com/JoseConseco/GoB/wiki/03-Workflow
