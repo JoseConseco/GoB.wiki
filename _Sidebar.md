@@ -8,7 +8,7 @@
 * [FAQ]
 
 [Home]: https://github.com/JoseConseco/GoB/wiki/Home
-[Setup]: https://github.com/JoseConseco/GoB/wiki/Installation
+[Installation]: https://github.com/JoseConseco/GoB/wiki/Installation
 
 [Features]: https://github.com/JoseConseco/GoB/wiki/Features
 [Project Path]: https://github.com/JoseConseco/GoB/wiki/Feature:-Project-Path
