@@ -5,5 +5,21 @@ With GoB, you will use your time only in the application to work on your model a
 
 ![image](https://user-images.githubusercontent.com/1472884/89920715-0678a480-dbfd-11ea-8ad5-bb9433eb1d72.png)
 
+
+# You can transfer
+* Objects (only meshes)
+* Polypainting
+* UVs
+* Mask
+* FaceMaps
+* Polygroup
+* Diffuse map
+* Normal map
+* Displacement map
+
+
+
+***
+
 ### Official GoZ Documentation
 http://docs.pixologic.com/user-guide/zbrush-other-programs/goz/about-goz/
