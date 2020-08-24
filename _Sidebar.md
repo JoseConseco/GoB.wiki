@@ -11,7 +11,7 @@
 ***
 * [FAQ]
   * [application not found]
-  * [PermissionError: [WinError 5]]
+  * [PermissionError: WinError 5]
 
 [Home]: https://github.com/JoseConseco/GoB/wiki/Home
 [Installation]: https://github.com/JoseConseco/GoB/wiki/Installation
