@@ -23,4 +23,4 @@
 [Workflow]: https://github.com/JoseConseco/GoB/wiki/Workflow
 [FAQ]: https://github.com/JoseConseco/GoB/wiki/FAQ
 [application not found]: https://github.com/JoseConseco/GoB/wiki/FAQ:-application-not-found
-[application not found]: https://github.com/JoseConseco/GoB/wiki/FAQ:-PermissionError:-[WinError-5]
+[PermissionError: WinError 5]: https://github.com/JoseConseco/GoB/wiki/FAQ:-PermissionError:-[WinError-5]
