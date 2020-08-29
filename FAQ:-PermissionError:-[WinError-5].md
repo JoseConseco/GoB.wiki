@@ -1,3 +1,1 @@
-PermissionError: [WinError 5]
-
-Possible solution: disabled and enabled the GoB addon.
+Possible solution: disabled and enabled the GoB addon. https://github.com/JoseConseco/GoB/issues/159
